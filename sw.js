@@ -1,6 +1,6 @@
 // Offline support: serve the app from cache instantly, refresh the cache in the background.
 // Bump VERSION when deploying so phones pick up the new files.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'maligai-' + VERSION;
 const ASSETS = [
   './', './index.html', './styles.css', './manifest.webmanifest',
